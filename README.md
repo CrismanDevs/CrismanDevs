@@ -7,20 +7,22 @@ Soy un **Ingeniero de Sistemas en formación** y **Desarrollador Web Fullstack**
 ### 🛠️ Tecnologías y Herramientas
 
 #### Lenguajes de Programación
-<img src="https://shields.io" alt="TypeScript" />
-<img src="https://shields.io" alt="Python" />
-<img src="https://shields.io" alt="PHP" />
-<img src="https://shields.io" alt="SQL" />
+![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)
 
 #### Frameworks y Herramientas
-<img src="https://shields.io" alt="Next.js" />
-<img src="https://shields.io" alt="Laravel" />
-<img src="https://shields.io" alt="Tailwind CSS" />
-<img src="https://shields.io" alt="Git" />
+![Next JS](https://img.shields.io/badge/Next-black.svg?style=for-the-badge&logo=next.js&logoColor=white)
+![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white)
+![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
 
 #### Bases de Datos y Almacenamiento
-<img src="https://shields.io" alt="Supabase" />
-<img src="https://shields.io" alt="MySQL" />
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
+
+#### Control de Versiones
+![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
 
 ---
 
@@ -43,12 +45,6 @@ Soy un **Ingeniero de Sistemas en formación** y **Desarrollador Web Fullstack**
 
 ### 📬 Conéctate conmigo
 
-<a href="https://linkedin.com" target="_blank">
-  <img src="https://shields.io" alt="LinkedIn" />
-</a>
-<a href="mailto:cristhianb397@gmail.com">
-  <img src="https://shields.io" alt="Gmail" />
-</a>
-<a href="https://wa.me" target="_blank">
-  <img src="https://shields.io" alt="WhatsApp" />
-</a>
+![LinkedIn](https://img.shields.io/badge/LinkedIn-aqua?style=for-the-badge&logo=linkedin&logoColor=white&color=0A66C2&link=https%3A%2F%2Fwww.linkedin.com%2Fin%2Fcristhian-jos%C3%A9-blanco-castillo-b22015426%2F)
+![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)
+![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)
