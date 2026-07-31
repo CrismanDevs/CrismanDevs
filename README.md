@@ -7,20 +7,20 @@ Soy un **Ingeniero de Sistemas en formación** y **Desarrollador Web Fullstack**
 ### 🛠️ Tecnologías y Herramientas
 
 #### Lenguajes de Programación
-![TypeScript](https://shields.io)
-![Python](https://shields.io)
-![PHP](https://shields.io)
-![SQL](https://shields.io)
+<img src="https://shields.io" alt="TypeScript" />
+<img src="https://shields.io" alt="Python" />
+<img src="https://shields.io" alt="PHP" />
+<img src="https://shields.io" alt="SQL" />
 
 #### Frameworks y Herramientas
-![Next.js](https://shields.io)
-![Laravel](https://shields.io)
-![Tailwind CSS](https://shields.io)
-![Git](https://shields.io)
+<img src="https://shields.io" alt="Next.js" />
+<img src="https://shields.io" alt="Laravel" />
+<img src="https://shields.io" alt="Tailwind CSS" />
+<img src="https://shields.io" alt="Git" />
 
 #### Bases de Datos y Almacenamiento
-![Supabase](https://shields.io)
-![MySQL](https://shields.io)
+<img src="https://shields.io" alt="Supabase" />
+<img src="https://shields.io" alt="MySQL" />
 
 ---
 
@@ -43,7 +43,12 @@ Soy un **Ingeniero de Sistemas en formación** y **Desarrollador Web Fullstack**
 
 ### 📬 Conéctate conmigo
 
-[![LinkedIn](https://shields.io)](https://www.linkedin.com/in/cristhian-jos%C3%A9-blanco-castillo-b22015426/)
-[![Gmail](https://shields.io)](mailto:cristhianb397@gmail.com)
-[![WhatsApp](https://shields.io)](https://wa.me)
-
+<a href="https://linkedin.com" target="_blank">
+  <img src="https://shields.io" alt="LinkedIn" />
+</a>
+<a href="mailto:cristhianb397@gmail.com">
+  <img src="https://shields.io" alt="Gmail" />
+</a>
+<a href="https://wa.me" target="_blank">
+  <img src="https://shields.io" alt="WhatsApp" />
+</a>
