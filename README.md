@@ -45,6 +45,6 @@ Soy un **Ingeniero de Sistemas en formación** y **Desarrollador Web Fullstack**
 
 ### 📬 Conéctate conmigo
 
-![LinkedIn](https://img.shields.io/badge/LinkedIn-aqua?style=for-the-badge&logo=linkedin&logoColor=white&color=0A66C2&link=https%3A%2F%2Fwww.linkedin.com%2Fin%2Fcristhian-jos%C3%A9-blanco-castillo-b22015426%2F)
-![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)
-![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/cristhian-josé-blanco-castillo-b22015426/)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:cristhianb397@gmail.com)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/584125994461)
